@@ -1,0 +1,41 @@
+name: CI
+
+# Draait bij elke push en pull request: tests + productie-build.
+# Een rode CI = niet deployen.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: intl, pdo_sqlite, sqlite3, mbstring, fileinfo, zip, gd
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Composer install
+        run: composer install --no-interaction --prefer-dist --no-progress
+
+      - name: npm install + build
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: App voorbereiden
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+
+      - name: Tests
+        run: php artisan test

@@ -1,0 +1,210 @@
+{
+  "notes": ["Keuken geopend tot 21:00", "Let op: 1 rekening per tafel", "Allergieën? Meld het ons!"],
+  "sections": [
+    {
+      "id": "eten",
+      "title": "Eten",
+      "categories": [
+        { "title": "Soepen", "items": [
+          { "name": "Uiensoep", "price": "9.50", "desc": "Franse uiensoep met gegratineerde kaas en knapperig brood." },
+          { "name": "Goulashsoep", "price": "9.50", "desc": "Hongaarse klassieker met malse stukjes rundvlees en paprika, heerlijk op smaak." },
+          { "name": "Tomaten-basilicumsoep", "price": "8.50", "desc": "Tomatensoep met basilicum." }
+        ]},
+        { "title": "Om te delen", "items": [
+          { "name": "Broodplankje met smeersels", "price": "9.50", "desc": "Vers brood met kruidenboter, aioli en olijven." },
+          { "name": "Tapasplank", "price": "16.95", "suffix": "p.p.", "desc": "Diverse warme en koude gerechtjes om te delen. Minimaal 2 personen." }
+        ]},
+        { "title": "Koude voorgerechten", "items": [
+          { "name": "Bruschetta", "price": "11.95", "desc": "4 stuks geroosterd brood met tomaat, basilicum en knoflook." },
+          { "name": "Carpaccio", "price": "15.95", "desc": "Dun gesneden ossenhaas met rucola, pijnboompitten, Parmezaanse kaas en truffelmayonaise." },
+          { "name": "Vitello Tonnato", "price": "17.95", "desc": "Dun gesneden kalfsvlees, rijkelijk belegd met kappertjes, rucola en tonijnmayonaise." },
+          { "name": "Ham-meloen", "price": "10.50", "desc": "Parmaham met zoete meloen, een verfrissende start." },
+          { "name": "Burrata", "price": "14.50", "desc": "Burrata met tomaat, serranoham, basilicum en pijnboompitten." },
+          { "name": "Kipcocktail", "price": "11.95", "desc": "Kip, cocktailsaus, tomaat, ananas en mandarijntjes." },
+          { "name": "Zalmcocktail", "price": "12.95", "desc": "Verse zalm, cocktailsaus, tomaat, ei en citroen." }
+        ]},
+        { "title": "Warme voorgerechten", "items": [
+          { "name": "Gebakken kastanjechampignons", "price": "9.95", "desc": "Champignons gebakken in olie met knoflook." },
+          { "name": "Scampi's in olie met knoflook", "price": "12.95", "desc": "Sappige scampi's gebakken in olie met knoflook." },
+          { "name": "Scampi's in kruidige roomsaus", "price": "12.95", "desc": "Scampi's in een huisgemaakte saus van de chef." },
+          { "name": "Calamares", "price": "11.95", "desc": "Krokante babycalamares met heerlijke knoflookdip." }
+        ]},
+        { "title": "Hafenstube Classics", "featured": true, "note": "Geserveerd met garnituur & keuze uit krieltjes, frietjes of aardappelkroketjes.", "items": [
+          { "name": "Wienerschnitzel", "price": "19.95", "desc": "Klassieke schnitzel met citroen." },
+          { "name": "Cordon Bleu", "price": "23.95", "desc": "Heerlijke cordon bleu gevuld met ham en kaas." },
+          { "name": "Hafenstube schnitzel", "price": "23.95", "desc": "Schnitzel met Hongaarse saus en een roerei met champignons.", "tag": "Huisspecialiteit" },
+          { "name": "Schnitzel Hongaar", "price": "22.95", "desc": "Schnitzel met Hongaarse saus." },
+          { "name": "Schnitzel champignonroomsaus", "price": "22.95", "desc": "Schnitzel met champignonroomsaus." },
+          { "name": "Schnitzel peperroomsaus", "price": "22.95", "desc": "Schnitzel met peperroomsaus." },
+          { "name": "Schnitzel Stroganoff", "price": "22.95", "desc": "Schnitzel met stroganoffsaus." }
+        ]},
+        { "title": "Vleesgerechten", "note": "Geserveerd met garnituur & keuze uit krieltjes, frietjes of aardappelkroketjes.", "items": [
+          { "name": "Steak (220 gr)", "price": "28.95", "desc": "Malse biefstuk met saus naar keuze (+3.25)." },
+          { "name": "Tournedos (250 gr)", "price": "35.95", "desc": "Ossenhaas met saus naar keuze (+3.25)." },
+          { "name": "Mixed grill", "price": "27.95", "desc": "Diverse vleessoorten van de beste kwaliteit." },
+          { "name": "Entrecôte (250 gr)", "price": "29.75", "desc": "Sappige entrecôte van de beste kwaliteit." },
+          { "name": "Varkenshaasmedaillons", "price": "25.95", "desc": "Malse varkenshaas met saus naar keuze (+3.25)." },
+          { "name": "Gemarineerde kipsaté", "price": "22.95", "desc": "Malse gemarineerde kipsaté." },
+          { "name": "T-bone steak (500 gr)", "price": "43.95", "desc": "Bestaande uit malse ossenhaas en entrecôte." },
+          { "name": "Kipshaslick", "price": "26.95", "desc": "Spies met gemarineerde kip, paprika, ui en champignons." },
+          { "name": "Brochette", "price": "26.95", "desc": "Spies met varkenshaas en biefstuk." },
+          { "name": "Griekse schotel", "price": "26.95", "desc": "Overheerlijke gyros met een souvlaki en tzatziki." },
+          { "name": "Spareribs", "price": "26.95", "desc": "Spareribs met een huisgemaakte saus.", "tag": "Favoriet" }
+        ]},
+        { "title": "Sauzen", "items": [
+          { "name": "Champignonroomsaus", "price": "3.25", "desc": "Romige saus met verse champignons." },
+          { "name": "Peperroomsaus", "price": "3.25", "desc": "Romige pepersaus met peperbolletjes." },
+          { "name": "Hongaarse saus", "price": "3.25", "desc": "Saus op basis van paprika en ui." },
+          { "name": "Gebakken champignons", "price": "3.25", "desc": "Champignons gebakken in boter." },
+          { "name": "Stroganoffsaus", "price": "3.25", "desc": "Romige saus met ui, champignons en paprika." }
+        ]},
+        { "title": "Visgerechten", "note": "Geserveerd met garnituur & keuze uit krieltjes, frietjes of aardappelkroketjes.", "items": [
+          { "name": "Zalmfilet", "price": "27.95", "desc": "Gebakken zalmfilet met romige bieslooksaus." },
+          { "name": "Kabeljauwhaas in bieslooksaus", "price": "28.95", "desc": "Gebakken kabeljauw met bieslooksaus." },
+          { "name": "Gemengde visschotel", "price": "28.95", "desc": "Assortiment van de beste kwaliteit vis." },
+          { "name": "Mosselen (seizoen)", "price": "Dagprijs", "desc": "Verse mosselen in diverse variaties." },
+          { "name": "Fish 'n chips", "price": "20.95", "desc": "Krokante vis met frieten." }
+        ]},
+        { "title": "Salades", "items": [
+          { "name": "Salade scampi's", "price": "23.95", "desc": "Frisse salade met sappige scampi's." },
+          { "name": "Salade kip", "price": "23.95", "desc": "Salade met kipfiletreepjes." },
+          { "name": "Salade burrata", "price": "23.95", "desc": "Salade met burrata en parmaham." },
+          { "name": "Salade teriyaki", "price": "23.95", "desc": "Salade met teriyaki bief." },
+          { "name": "Vega salade", "price": "21.95", "desc": "Frisse salade met verse groente en fruit.", "tag": "Vega" }
+        ]},
+        { "title": "Voor de kids", "note": "T/m 12 jaar.", "items": [
+          { "name": "Schnitzelke", "price": "10.95", "desc": "Kinderschnitzel met frietjes en appelmoes." },
+          { "name": "Frikadel", "price": "10.95", "desc": "Frikadel met frietjes en appelmoes." },
+          { "name": "Kipnuggets", "price": "10.95", "desc": "Kipnuggets met frietjes en appelmoes." }
+        ]},
+        { "title": "Desserts", "note": "Wij serveren Laaker Boere Ies! Supplement slagroom +1.00.", "items": [
+          { "name": "Chocolademousse", "price": "8.75", "desc": "Huisgemaakte (melk)chocolademousse." },
+          { "name": "Tiramisu", "price": "10.75", "desc": "Italiaanse klassieker met mascarpone en lange vingers." },
+          { "name": "Coupe Speculoos", "price": "9.50", "desc": "Speculoos-ijs met Biscoff crumble en speculoossaus." },
+          { "name": "Coupe Amaretto", "price": "11.00", "desc": "Amaretto-ijs met amandelen, caramelsaus en een glaasje amaretto." },
+          { "name": "Banaan Royale", "price": "9.50", "desc": "Banaanchique-ijs met verse banaan en chocoladesaus." },
+          { "name": "Affogato", "price": "6.95", "desc": "Vanille-ijs overgoten met espresso en een glaasje koffielikeur met slagroom." },
+          { "name": "Coupe caramel", "price": "9.25", "desc": "Caramel-mascarpone-ijs met caramelsaus." },
+          { "name": "Dame blanche", "price": "9.25", "desc": "Vanille-ijs met warme chocoladesaus." },
+          { "name": "Chocolade verwennerij", "price": "9.75", "desc": "Moelleux en chocolademousse met heerlijk chocolade-ijs." },
+          { "name": "Crème brûlée", "price": "8.25", "desc": "Klassiek Frans dessert met gekarameliseerde suiker." },
+          { "name": "Coupe Kinder Bueno", "price": "6.50", "desc": "Kinderfavoriet met Kinder Bueno chocolade." }
+        ]}
+      ]
+    },
+    {
+      "id": "drinken",
+      "title": "Drinken",
+      "categories": [
+        { "title": "Koude dranken", "compact": true, "items": [
+          { "name": "Coca-Cola", "price": "3.25" }, { "name": "Coca-Cola Zero", "price": "3.25" },
+          { "name": "Fanta Orange", "price": "3.25" }, { "name": "Fanta Cassis", "price": "3.25" },
+          { "name": "Sprite", "price": "3.25" }, { "name": "Water blauw", "price": "3.00" },
+          { "name": "Water rood", "price": "3.00" }, { "name": "Water fles 0,75 L", "price": "6.50" },
+          { "name": "Blizz Bitter Lemon", "price": "3.40" }, { "name": "Blizz Tonic", "price": "3.40" },
+          { "name": "Blizz Ginger Ale", "price": "3.40" }, { "name": "Fuze Tea Sparkling", "price": "3.40" },
+          { "name": "Fuze Tea Green", "price": "3.40" }, { "name": "Fuze Tea Peach", "price": "3.40" },
+          { "name": "Fuze Tea Mango", "price": "3.40" }, { "name": "Appelsap", "price": "3.30" },
+          { "name": "Fristi", "price": "3.25" }, { "name": "Rivella", "price": "3.40" },
+          { "name": "Jus d'orange", "price": "3.40" }, { "name": "Chocomel", "price": "3.25" },
+          { "name": "Melk", "price": "2.75" }, { "name": "Red Bull", "price": "4.50" }
+        ]},
+        { "title": "Bieren van de tap", "compact": true, "note": "Vraag naar ons wisselend aanbod op de wisseltap.", "items": [
+          { "name": "Swinckels", "price": "3.50" }, { "name": "Cornet", "price": "5.75" },
+          { "name": "Weihenstephaner 0,5 L", "price": "6.75" }, { "name": "La Trappe Blond", "price": "5.50" },
+          { "name": "Wisseltap", "price": "5.50" }
+        ]},
+        { "title": "Bieren op fles", "compact": true, "items": [
+          { "name": "Corona", "price": "5.75" }, { "name": "Desperados", "price": "5.75" },
+          { "name": "Jupiler", "price": "3.50" }, { "name": "Omer", "price": "5.75" },
+          { "name": "La Trappe Dubbel", "price": "4.75" }, { "name": "La Trappe Isid'or", "price": "5.50" },
+          { "name": "La Trappe Tripel", "price": "5.50" }, { "name": "La Trappe Witte Trappist", "price": "5.25" },
+          { "name": "Weihenstephaner 0.0", "price": "6.00" }, { "name": "Radler 0.0", "price": "3.75" },
+          { "name": "Swinckels 0.0", "price": "3.75" }, { "name": "Rodenbach Fruitage 0.0", "price": "4.50" }
+        ]},
+        { "title": "Huiswijnen per glas", "compact": true, "items": [
+          { "name": "Wit zoet", "price": "5.25" }, { "name": "Pinot Grigio", "price": "5.25" },
+          { "name": "Chardonnay", "price": "5.50" }, { "name": "Rosé", "price": "5.25" },
+          { "name": "Merlot", "price": "5.25" }, { "name": "Shiraz (rood)", "price": "" },
+          { "name": "Alcoholvrij", "price": "4.95" }
+        ]},
+        { "title": "Spritz & sangria", "compact": true, "items": [
+          { "name": "Aperol Spritz", "price": "8.95" }, { "name": "Limoncello Spritz", "price": "8.95" },
+          { "name": "Sangria glas wit/rood", "price": "5.75" }, { "name": "Sangria kan wit/rood", "price": "19.50" }
+        ]},
+        { "title": "Mousserend per glas", "compact": true, "note": "Prosecco naturel, aardbei (+0.50) of limoncello (+0.50).", "items": [
+          { "name": "Prosecco Costaross 20 cl", "price": "8.95" }, { "name": "Cava Freixenet 20 cl", "price": "8.95" },
+          { "name": "Prosecco (glas)", "price": "5.00" }
+        ]},
+        { "title": "Aperitieven", "compact": true, "items": [
+          { "name": "Campari", "price": "4.75" }, { "name": "Martini wit", "price": "4.50" },
+          { "name": "Martini rood", "price": "4.50" }, { "name": "Porto Cruz wit", "price": "5.75" },
+          { "name": "Porto Niepoort rood", "price": "5.75" }
+        ]},
+        { "title": "Gin-tonic", "compact": true, "items": [
+          { "name": "Gordon's", "price": "9.95" }, { "name": "Tanqueray", "price": "11.95" },
+          { "name": "Hendrick's", "price": "12.95" }, { "name": "Pink", "price": "10.95" }
+        ]},
+        { "title": "Mixdranken", "compact": true, "items": [
+          { "name": "Bacardi-Cola", "price": "9.50" }, { "name": "Captain Morgan-Cola", "price": "9.50" },
+          { "name": "Malibu-Cola", "price": "9.00" }, { "name": "Vodka-Red Bull", "price": "9.75" },
+          { "name": "Vodka-jus d'orange", "price": "9.50" }, { "name": "Campari-jus d'orange", "price": "9.50" },
+          { "name": "Jack-Cola", "price": "9.50" }
+        ]},
+        { "title": "Gedistilleerd", "compact": true, "items": [
+          { "name": "Jenever jong/oud", "price": "4.00" }, { "name": "Jägermeister", "price": "4.00" },
+          { "name": "Limoncello", "price": "4.50" }, { "name": "Calvados", "price": "5.75" },
+          { "name": "Franse cognac", "price": "5.75" }, { "name": "Sambuca", "price": "4.50" },
+          { "name": "Ouzo", "price": "4.50" }, { "name": "Baileys", "price": "4.50" },
+          { "name": "Tia Maria", "price": "4.50" }, { "name": "Amaretto", "price": "4.75" },
+          { "name": "Frangelico", "price": "4.50" }, { "name": "Grand Marnier", "price": "5.00" },
+          { "name": "Licor 43", "price": "4.50" }, { "name": "Averna", "price": "4.50" },
+          { "name": "Cointreau", "price": "5.00" }, { "name": "Whiskey", "price": "5.00" },
+          { "name": "Jack Daniel's", "price": "5.75" }, { "name": "Captain Morgan", "price": "4.50" },
+          { "name": "Pernod", "price": "4.50" }, { "name": "Belvedere vodka", "price": "5.75" },
+          { "name": "Grey Goose vodka", "price": "6.75" }
+        ]},
+        { "title": "Warme dranken", "compact": true, "items": [
+          { "name": "Koffie", "price": "3.25" }, { "name": "Cappuccino", "price": "3.50" },
+          { "name": "Latte macchiato", "price": "4.00" }, { "name": "Koffie verkeerd", "price": "3.50" },
+          { "name": "Espresso", "price": "3.20" }, { "name": "Doppio", "price": "4.50" },
+          { "name": "Thee (diverse smaken)", "price": "3.00" }, { "name": "Verse muntthee", "price": "3.75" },
+          { "name": "Warme chocolade", "price": "3.50" }, { "name": "Latte speciaal", "price": "4.50" }
+        ]},
+        { "title": "Dessertkoffies", "compact": true, "items": [
+          { "name": "Irish coffee (whisky)", "price": "8.50" }, { "name": "Italian coffee (amaretto)", "price": "8.50" },
+          { "name": "Spanish coffee (Licor 43)", "price": "8.50" }, { "name": "French coffee (vieux)", "price": "8.50" },
+          { "name": "Hafenstube coffee (koffielikeur)", "price": "8.00" }
+        ]}
+      ]
+    },
+    {
+      "id": "wijn",
+      "title": "Wijn per fles",
+      "categories": [
+        { "title": "Wit", "items": [
+          { "name": "Riesling Spätlese, Langguth, Rheinhessen", "price": "28.50", "desc": "Een zachte zoete wijn met aroma's van perzik en tropisch fruit." },
+          { "name": "Sauvignon Blanc, Marlborough", "price": "28.50", "desc": "Moderne sauvignon met kruisbessen en meloen. Lange afdronk van passievrucht en citrus." },
+          { "name": "Pinot Grigio, Terre Siciliane", "price": "28.50", "desc": "Gebalanceerde, elegante pinot grigio met kenmerken van exotisch fruit." },
+          { "name": "Viognier, Le Bottle, Languedoc", "price": "29.50", "desc": "Laat u verrassen door het aromatische en zonnige bouquet vol rijp fruit." },
+          { "name": "Les Bertholets Chardonnay", "price": "30.50", "desc": "Volle, goudgele Zuid-Franse chardonnay met subtiel hout, tonen van rijp geel en tropisch fruit." }
+        ]},
+        { "title": "Rosé", "items": [
+          { "name": "Routes de France Rosé", "price": "28.50", "desc": "Licht zalmroze rosé met aroma's van verse framboos en aardbei." }
+        ]},
+        { "title": "Rood", "items": [
+          { "name": "Les Plos Syrah, Carcassonne", "price": "28.50", "desc": "Rode droge syrah bomvol rood fruit." },
+          { "name": "Primitivo, Per Tutti, Puglia", "price": "28.50", "desc": "Elegante, donkerrode volle wijn met aroma van rijpe pruimen en kersenjam." },
+          { "name": "Les Bertholets Grande Réserve G.S.M.", "price": "30.50", "desc": "Krachtig en gestructureerd: bramen, bosbessen, kruiden, leer en tabak." }
+        ]},
+        { "title": "Mousserend", "items": [
+          { "name": "Champagne Monthuys Grand Cru Brut", "price": "65.00", "desc": "Elegant en zuiver, met sappige tonen van appel, perzik, abrikoos en brioche." },
+          { "name": "Prosecco Astoria DOC", "price": "32.50", "desc": "Droog en fris, elegante zuren met een afdronk van rijp wit fruit." },
+          { "name": "Prosecco Rosé Astoria DOC", "price": "32.50", "desc": "Zacht maar fris, met subtiele tonen van rood fruit." },
+          { "name": "Cava Freixenet Brut", "price": "27.50", "desc": "Milde droge cava met tonen van rijpe peren en rozijnen." },
+          { "name": "Carl Jung alcoholvrij", "price": "25.00", "desc": "Subtiele kenmerken van citrus, groene appel en perzik." }
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Maandelijks updates voorstellen voor PHP- en JS-pakketten en de CI zelf.
+# Elke update is een pull request; CI test hem automatisch.
+version: 2
+updates:
+  - package-ecosystem: composer
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      laravel-filament:
+        patterns: ["laravel/*", "filament/*", "livewire/*"]
+    open-pull-requests-limit: 5
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 5
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
